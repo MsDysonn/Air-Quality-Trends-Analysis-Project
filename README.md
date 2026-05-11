@@ -93,20 +93,7 @@ This architecture enables scalability, security, and clear separation of concern
 
 ---
 
-## 👥 Team & Leadership
 
-**Team Leader & Full-Stack Integration Architect:**  
-Hirusha D G A D (IT23183018)
-
-Key contributions include:
-- AI forecasting engine & backtesting
-- LLM agent design and orchestration
-- Authentication & tier enforcement
-- System-wide integration and documentation leadership
-
-(Full contribution breakdown available in the final report) :contentReference[oaicite:2]{index=2}.
-
----
 
 ## 🎯 Academic Context
 
@@ -126,6 +113,3 @@ Key contributions include:
 
 ---
 
-## 📜 License
-
-This project is released for **academic and learning purposes**.
